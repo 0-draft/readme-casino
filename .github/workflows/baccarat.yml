@@ -33,7 +33,7 @@ jobs:
           set -euo pipefail
           if ! [[ "$TITLE" =~ ^bac\|bet\ (player|banker|tie|ppair|bpair)\ (1|2|5|10|25)\ [0-9]{1,9}$ ]]; then
             echo "ok=false" >> "$GITHUB_OUTPUT"
-            gh issue close "$NUMBER" --comment "That is not a bet I can read. Click a chip on the table instead: https://github.com/0-draft/casino#baccarat"
+            gh issue close "$NUMBER" --comment "That is not a bet I can read. Click a chip on the table instead: https://github.com/0-draft/readme-casino#baccarat"
             exit 0
           fi
 
@@ -141,7 +141,7 @@ jobs:
           comment: |
             ${{ steps.hand.outputs.message }}
 
-            The table is [here](https://github.com/0-draft/casino#baccarat). Thanks @${{ github.event.issue.user.login }}.
+            The table is [here](https://github.com/0-draft/readme-casino#baccarat). Thanks @${{ github.event.issue.user.login }}.
 
       # The steps above carry an implicit success() gate, so a failed push
       # closes no issue and posts no comment. Say so on the issue.

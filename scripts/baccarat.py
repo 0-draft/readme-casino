@@ -54,7 +54,7 @@ LOG_PATH = pathlib.Path(".github/baccarat-log.txt")
 START_MARKER = "<!-- BACCARAT:START -->"
 END_MARKER = "<!-- BACCARAT:END -->"
 
-REPO = "0-draft/casino"
+REPO = "0-draft/readme-casino"
 ASSET = f"https://raw.githubusercontent.com/{REPO}/main/.github/cards"
 BODY = "Just+click+Submit+new+issue.+The+table+updates+in+about+30+seconds."
 
@@ -506,7 +506,7 @@ def describe(entry: dict) -> str:
 # --------------------------------------------------------------------------
 
 def header() -> str:
-    return ("Baccarat played on github.com/0-draft/casino. Newest last.\n"
+    return ("Baccarat played on github.com/0-draft/readme-casino. Newest last.\n"
             "Hand, the bet, the player's cards and point, the banker's, the result"
             " (p and b mark a player or banker pair), what the bet paid, and who"
             " placed it.\n")

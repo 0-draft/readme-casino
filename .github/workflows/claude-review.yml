@@ -87,7 +87,7 @@ jobs:
             REPO: ${{ github.repository }}
             PR: ${{ github.event.pull_request.number }}
 
-            This repository (0-draft/casino): Blackjack and baccarat played by whoever turns up. Every decision or bet is a GitHub issue and both tables are the README.
+            This repository (0-draft/readme-casino): Blackjack and baccarat played by whoever turns up. Every decision or bet is a GitHub issue and both tables are the README.
 
             Before reviewing, read whatever this repository says about itself: CLAUDE.md,
             AGENTS.md, CONTRIBUTING.md, README.md (and README.ja.md if present), and the
