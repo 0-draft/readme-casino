@@ -1,5 +1,5 @@
 <!-- markdownlint-disable-next-line MD033 -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/casino-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/casino-light.png" width="96"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/readme-casino-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/readme-casino-light.png" width="96"></picture>
 
 # Casino
 
