@@ -68,42 +68,30 @@
    "KC",
    "AS",
    "7C",
-   "8D"
+   "8D",
+   "2H",
+   "TC"
   ],
   "number": 1
  },
  "hand": {
-  "number": 13,
-  "phase": "player",
-  "bet": 1.0,
+  "number": 14,
+  "phase": "betting",
+  "bet": 0,
   "insurance": 0,
-  "hands": [
-   {
-    "cards": [
-     "AS",
-     "8D"
-    ],
-    "bet": 1.0,
-    "doubled": false,
-    "done": false,
-    "surrendered": false,
-    "from_split": false
-   }
-  ],
+  "hands": [],
   "active": 0,
-  "up": "7C",
+  "up": null,
   "hole": null,
   "dealer": [],
   "peeked": false,
-  "by": [
-   "deepak-dulal"
-  ]
+  "by": []
  },
  "result": -2.0,
- "hands_played": 12,
+ "hands_played": 13,
  "coach": {
   "cost": -0.12752689729664324,
-  "decisions": 16
+  "decisions": 17
  },
  "players": {
   "kanywst": {
@@ -113,11 +101,37 @@
   },
   "deepak-dulal": {
    "hands": 1,
-   "decisions": 0,
+   "decisions": 1,
    "cost": 0.0
   }
  },
  "recent": [
+  {
+   "number": 13,
+   "bet": 1.0,
+   "hands": [
+    {
+     "cards": [
+      "AS",
+      "8D"
+     ],
+     "result": "push",
+     "bet": 1.0,
+     "doubled": false
+    }
+   ],
+   "dealer": [
+    "7C",
+    "2H",
+    "TC"
+   ],
+   "dealer_total": 19,
+   "insurance": 0,
+   "net": 0.0,
+   "by": [
+    "deepak-dulal"
+   ]
+  },
   {
    "number": 12,
    "bet": 1.0,
@@ -167,32 +181,6 @@
    "dealer_total": 12,
    "insurance": 0,
    "net": -25.0,
-   "by": [
-    "kanywst"
-   ]
-  },
-  {
-   "number": 10,
-   "bet": 25.0,
-   "hands": [
-    {
-     "cards": [
-      "TS",
-      "KC"
-     ],
-     "result": "won",
-     "bet": 25.0,
-     "doubled": false
-    }
-   ],
-   "dealer": [
-    "5H",
-    "KC",
-    "7H"
-   ],
-   "dealer_total": 22,
-   "insurance": 0,
-   "net": 25.0,
    "by": [
     "kanywst"
    ]
