@@ -65,22 +65,39 @@
    "7S",
    "AC",
    "9S",
-   "KC"
+   "KC",
+   "AS",
+   "7C",
+   "8D"
   ],
   "number": 1
  },
  "hand": {
   "number": 13,
-  "phase": "betting",
-  "bet": 0,
+  "phase": "player",
+  "bet": 1.0,
   "insurance": 0,
-  "hands": [],
+  "hands": [
+   {
+    "cards": [
+     "AS",
+     "8D"
+    ],
+    "bet": 1.0,
+    "doubled": false,
+    "done": false,
+    "surrendered": false,
+    "from_split": false
+   }
+  ],
   "active": 0,
-  "up": null,
+  "up": "7C",
   "hole": null,
   "dealer": [],
   "peeked": false,
-  "by": []
+  "by": [
+   "deepak-dulal"
+  ]
  },
  "result": -2.0,
  "hands_played": 12,
@@ -93,6 +110,11 @@
    "hands": 12,
    "decisions": 16,
    "cost": -0.12752689729664324
+  },
+  "deepak-dulal": {
+   "hands": 1,
+   "decisions": 0,
+   "cost": 0.0
   }
  },
  "recent": [
