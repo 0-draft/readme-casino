@@ -70,22 +70,39 @@
    "7C",
    "8D",
    "2H",
-   "TC"
+   "TC",
+   "9D",
+   "JS",
+   "AH"
   ],
   "number": 1
  },
  "hand": {
   "number": 14,
-  "phase": "betting",
-  "bet": 0,
+  "phase": "player",
+  "bet": 1.0,
   "insurance": 0,
-  "hands": [],
+  "hands": [
+   {
+    "cards": [
+     "9D",
+     "AH"
+    ],
+    "bet": 1.0,
+    "doubled": false,
+    "done": false,
+    "surrendered": false,
+    "from_split": false
+   }
+  ],
   "active": 0,
-  "up": null,
+  "up": "JS",
   "hole": null,
   "dealer": [],
-  "peeked": false,
-  "by": []
+  "peeked": true,
+  "by": [
+   "kanywst"
+  ]
  },
  "result": -2.0,
  "hands_played": 13,
@@ -95,7 +112,7 @@
  },
  "players": {
   "kanywst": {
-   "hands": 12,
+   "hands": 13,
    "decisions": 16,
    "cost": -0.12752689729664324
   },
