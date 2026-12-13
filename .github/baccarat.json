@@ -13,31 +13,59 @@
    "4H",
    "7H",
    "5D",
-   "5D"
+   "5D",
+   "AD",
+   "9D",
+   "TD",
+   "7C",
+   "AC"
   ],
   "number": 1,
   "road": [
    "B",
    "B",
-   "P"
+   "P",
+   "B"
   ]
  },
- "hand": 4,
- "result": 0.95,
- "hands_played": 3,
+ "hand": 5,
+ "result": -0.050000000000000044,
+ "hands_played": 4,
  "coach": {
-  "cost": 0.00244685964444602,
-  "bets": 3
+  "cost": 0.0032596878012138286,
+  "bets": 4
  },
  "players": {
   "kanywst": {
-   "hands": 3,
-   "wagered": 3.0,
-   "net": 0.95,
-   "cost": 0.00244685964444602
+   "hands": 4,
+   "wagered": 4.0,
+   "net": -0.050000000000000044,
+   "cost": 0.0032596878012138286
   }
  },
  "recent": [
+  {
+   "number": 4,
+   "spot": "player",
+   "bet": 1.0,
+   "player": [
+    "AD",
+    "TD",
+    "AC"
+   ],
+   "banker": [
+    "9D",
+    "7C"
+   ],
+   "outcome": "banker",
+   "pairs": {
+    "player": false,
+    "banker": false
+   },
+   "net": -1.0,
+   "cost": 0.000813,
+   "by": "kanywst"
+  },
   {
    "number": 3,
    "spot": "player",
@@ -79,27 +107,6 @@
    },
    "net": -1.0,
    "cost": 0.001341,
-   "by": "kanywst"
-  },
-  {
-   "number": 1,
-   "spot": "banker",
-   "bet": 1.0,
-   "player": [
-    "7D",
-    "5S"
-   ],
-   "banker": [
-    "3H",
-    "6S"
-   ],
-   "outcome": "banker",
-   "pairs": {
-    "player": false,
-    "banker": false
-   },
-   "net": 0.95,
-   "cost": 0.0,
    "by": "kanywst"
   }
  ]
